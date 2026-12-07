@@ -26,7 +26,7 @@ def label(raw):
 def parse_item(item):
     title = item["title"]["instances"][0]
     rec = {"workday_id": title["instanceId"], "section": title["text"]}
-    m = re.match(r"^([A-Z]+) (\w+(?: [A-Z])?)-(\w+) - (.*)$", title["text"])
+    m = re.match(r"^([A-Z]+) (\w+(?: [A-Z])?)-([\w-]+) - (.*)$", title["text"])
     if m:
         rec.update(subject=m[1], number=m[2], section_code=m[3], title=m[4])
     for f in item.get("subtitles", []) + item.get("detailResultFields", []):
