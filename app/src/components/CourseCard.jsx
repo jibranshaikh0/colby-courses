@@ -5,7 +5,7 @@ import ReviewsSection from './ReviewsSection.jsx';
 
 const PILL_VARIANT = { Open: 'success', Waitlist: 'warning', Closed: 'error', Other: 'neutral' };
 
-function CourseCard({ course: c, reviewsOn, testMode }) {
+function CourseCard({ course: c, reviewsOn, testMode, termLabel }) {
   const [open, setOpen] = useState(false);
   const status = String(c['Section Status'] ?? '');
   const meta = [c._instructors.join(', ') || 'Staff', c.Credits, c['Enrolled/Capacity']]
@@ -71,7 +71,7 @@ function CourseCard({ course: c, reviewsOn, testMode }) {
               courseId={c._code.replace(/-[^-]*$/, '')}
               sectionId={String(c.workday_id)}
               instructorId={null}
-              term="Fall 2026"
+              term={termLabel || 'Fall 2026'}
               testMode={testMode}
             />
           )}

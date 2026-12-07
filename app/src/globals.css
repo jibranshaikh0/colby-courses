@@ -26,6 +26,8 @@ a { color: var(--color-text-accent); }
 .topnav .brand { font-weight: var(--font-weight-bold); font-size: var(--font-size-lg); color: var(--color-text-primary); text-decoration: none; margin-right: auto; }
 .topnav a { text-decoration: none; }
 .topnav a:hover { text-decoration: underline; }
+.term-switch { margin-left: auto; min-width: 150px; }
+.topnav .brand { margin-right: 0; }
 
 /* Landing */
 .landing-hero .wrap { padding-top: 56px; padding-bottom: 28px; }
