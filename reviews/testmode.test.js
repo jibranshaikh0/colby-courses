@@ -63,6 +63,10 @@ function walk(n, fn) {
   (n.children || []).forEach((c) => walk(c, fn));
 }
 
+async function flush() {
+  await new Promise((resolve) => setImmediate(resolve));
+}
+
 test('test namespace is isolated from the developer-preview namespace', () => {
   localStorage.clear();
   mock.useStorageKey(TEST_STORAGE_KEY);
@@ -117,7 +121,7 @@ test('public stats never expose user ids or emails (input privacy)', () => {
     'exact public comment payload preserves legitimate @ text and contains no identity fields');
 });
 
-test('exact stored XSS payload becomes a text node with innerHTML assignments forbidden', () => {
+test('exact stored XSS payload becomes a text node with innerHTML assignments forbidden', async () => {
   localStorage.clear();
   mock.useStorageKey(TEST_STORAGE_KEY);
   const payload = '<img src=x onerror=alert(1)><script>alert(2)</script>';
@@ -134,6 +138,7 @@ test('exact stored XSS payload becomes a text node with innerHTML assignments fo
   assert.equal(JSON.parse(localStorage.getItem(TEST_STORAGE_KEY)).reviews.find(r => r.courseId === 'XS1').comment, payload);
   const card = new StubEl('div');
   ui.mountStudentReviews(card, { courseId: 'XS1', instructorId: null, term: TERM, testMode: true });
+  await flush();
   let bad = 0;
   let foundPayload = false;
   walk(card, (n) => {
@@ -144,11 +149,12 @@ test('exact stored XSS payload becomes a text node with innerHTML assignments fo
   assert.equal(foundPayload, true, 'payload shows as plain text');
 });
 
-test('test-mode UI carries SIMULATED wording and no verification claims', () => {
+test('test-mode UI carries SIMULATED wording and no verification claims', async () => {
   localStorage.clear();
   mock.useStorageKey(TEST_STORAGE_KEY);
   const card = new StubEl('div');
   ui.mountStudentReviews(card, { courseId: 'W1', instructorId: null, term: TERM, testMode: true });
+  await flush();
   const all = card.textContent;
   assert.ok(/SIMULATED|SIMULATION/.test(all), 'simulated wording present');
   assert.ok(!/Colby email verified/.test(all), 'no email-verified claim in test mode');
@@ -187,6 +193,7 @@ test('opt-in gate blocks review UI until explicit entry (boot control flow)', as
     querySelectorAll: (sel) => (sel === 'details.course[open]' ? [openCard] : []),
   };
   await import('./boot.js?gate=1');
+  await flush();
   const gate = body.children.find((c) => c.className === 'sr-testgate');
   assert.ok(gate, 'opt-in gate is shown');
   assert.ok(!gate.attrs['aria-modal'], 'no false modal claim: the page behind stays keyboard-reachable');
@@ -204,6 +211,7 @@ test('opt-in gate blocks review UI until explicit entry (boot control flow)', as
   checkbox.listeners.change.forEach((f) => f());
   assert.equal(enter.disabled, false);
   enter.listeners.click.forEach((f) => f());
+  await flush();
   assert.ok(gate.removed, 'gate removed after entry');
   assert.ok(body.children.find((c) => c.className === 'sr-testbanner'), 'banner appears after entry');
   assert.ok(cardBody.children.find((c) => c.className === 'student-reviews'), 'review UI mounts after entry');
@@ -223,20 +231,26 @@ test('stored opt-in activates test mode directly on later loads', async () => {
     querySelectorAll: () => [],
   };
   await import('./boot.js?gate=2');
+  await flush();
   assert.ok(!body.children.find((c) => c.className === 'sr-testgate'), 'no second gate');
   assert.ok(body.children.find((c) => c.className === 'sr-testbanner'), 'banner shows directly');
 });
 
-test('no network primitives anywhere in reviews/ (grep)', async () => {
+test('no network primitives anywhere in reviews/ except the real backend adapter (grep)', async () => {
   const { readdirSync, readFileSync } = await import('node:fs');
   const pat = /\bfetch\s*\(|XMLHttpRequest|sendBeacon|WebSocket|EventSource|import\s*\(\s*['"]https?:/;
+  // backend-supabase.js is the single documented exemption: it IS the real
+  // backend adapter, and its network calls are the whole point. Every other
+  // file in reviews/ must stay network-free.
+  const NETWORK_ADAPTER = 'backend-supabase.js';
   for (const f of readdirSync('reviews')) {
-    if (!/\.js$/.test(f) || f.endsWith('.test.js')) continue;
+    if (!/\.js$/.test(f) || f.endsWith('.test.js') || f === NETWORK_ADAPTER) continue;
     assert.ok(!pat.test(readFileSync('reviews/' + f, 'utf8')), f + ' references the network');
   }
+  assert.ok(pat.test(readFileSync('reviews/' + NETWORK_ADAPTER, 'utf8')), NETWORK_ADAPTER + ' is the documented network adapter');
 });
 
-test('review forms in different cards use distinct radio groups (cross-card collision guard)', () => {
+test('review forms in different cards use distinct radio groups (cross-card collision guard)', async () => {
   // Regression for the account-reproduced bug: identical radio names fused all
   // mounted forms into one group, so answering in one card silently cleared the
   // visible check in another while its answers object kept the stale value.
@@ -249,6 +263,7 @@ test('review forms in different cards use distinct radio groups (cross-card coll
   const cardB = new StubEl('div');
   ui.mountStudentReviews(cardA, { courseId: 'RA', instructorId: null, term: TERM, testMode: true });
   ui.mountStudentReviews(cardB, { courseId: 'RB', instructorId: null, term: TERM, testMode: true });
+  await flush();
   const namesA = new Set(), namesB = new Set();
   walk(cardA, (n) => { if (n.type === 'radio') namesA.add(n.name); });
   walk(cardB, (n) => { if (n.type === 'radio') namesB.add(n.name); });
@@ -257,6 +272,6 @@ test('review forms in different cards use distinct radio groups (cross-card coll
   for (const n of namesA) assert.ok(!namesB.has(n), 'radio group shared across cards: ' + n);
 });
 
- test('DOM harness rejects an innerHTML assignment (negative control)', () => {
+test('DOM harness rejects an innerHTML assignment (negative control)', () => {
   assert.throws(() => { new StubEl('div').innerHTML = '<img src=x>'; }, /Unsafe innerHTML/);
 });

@@ -162,8 +162,10 @@ function render(root, ctx) {
     : FOOTNOTE));
 
   if (user) {
-    root.appendChild(el('p', 'sr-user',
-      (testMode ? 'Signed in (simulated) as ' : 'Signed in (mock) as ') + user.email));
+    const how = testMode ? 'Signed in (simulated) as '
+      : backend.kind === 'mock' ? 'Signed in (mock) as '
+      : 'Signed in as ';
+    root.appendChild(el('p', 'sr-user', how + user.email));
     const out = el('button', 'sr-btn', 'Sign out');
     out.type = 'button';
     out.addEventListener('click', () => { backend.signOut(); render(root, ctx); });
@@ -192,21 +194,32 @@ function buildSignIn(root, ctx, testMode) {
   const email = el('input', 'sr-input'); email.type = 'email'; email.placeholder = 'you@colby.edu';
   const send = el('button', 'sr-btn', testMode ? 'Get test code' : 'Send code'); send.type = 'button';
   const msg = el('p', 'sr-msg');
-  send.addEventListener('click', () => {
-    const r = backend.sendCode(email.value);
+  send.addEventListener('click', async () => {
+    send.disabled = true;
+    let r;
+    try { r = await backend.sendCode(email.value); }
+    catch { msg.textContent = 'Sign-in is unavailable right now.'; send.disabled = false; return; }
+    send.disabled = false;
     if (!r.ok) { msg.textContent = r.error; return; }
     msg.textContent = '';
-    // SIMULATED: the code is shown on screen because no email exists in the mock.
-    const notice = el('p', 'sr-mockcode', (testMode
-      ? 'SIMULATED: no email was sent. Your test code is '
-      : 'MOCK: no email was sent. Your code is ') + r.mockCode);
-    wrap.appendChild(notice);
+    // SIMULATED (mock only): the code is shown on screen because no email exists
+    // in the mock. The real backend emails the code; never display one here.
+    if (r.mockCode !== undefined) {
+      wrap.appendChild(el('p', 'sr-mockcode', (testMode
+        ? 'SIMULATED: no email was sent. Your test code is '
+        : 'MOCK: no email was sent. Your code is ') + r.mockCode));
+    } else {
+      wrap.appendChild(el('p', 'sr-mockcode',
+        'A 6-digit code was sent to ' + email.value.trim() + '. Check your email.'));
+    }
     const code = el('input', 'sr-input'); code.inputMode = 'numeric'; code.placeholder = '6-digit code';
     const verify = el('button', 'sr-btn', 'Verify'); verify.type = 'button';
-    verify.addEventListener('click', () => {
-      const v = backend.verifyCode(email.value, code.value);
+    verify.addEventListener('click', async () => {
+      let v;
+      try { v = await backend.verifyCode(email.value, code.value); }
+      catch { msg.textContent = 'Sign-in is unavailable right now.'; return; }
       if (!v.ok) { msg.textContent = v.error; return; }
-      render(root, ctx);
+      await render(root, ctx);
     });
     wrap.appendChild(code); wrap.appendChild(verify);
   });
@@ -259,15 +272,24 @@ function buildForm(root, ctx, user) {
   form.appendChild(attest);
   const msg = el('p', 'sr-msg');
   const submit = el('button', 'sr-btn sr-btn-primary', 'Submit review'); submit.type = 'button';
-  submit.addEventListener('click', () => {
+  submit.addEventListener('click', async () => {
     msg.textContent = '';
     if (!cb.checked) { msg.textContent = 'Please confirm you took this course.'; return; }
-    const r = backend.submitReview(user, {
-      courseId: ctx.courseId, instructorId: ctx.instructorId, term: termSel.value,
-      answers, comment: comment.value,
-    });
+    submit.disabled = true;
+    let r;
+    try {
+      r = await backend.submitReview(user, {
+        courseId: ctx.courseId, instructorId: ctx.instructorId, term: termSel.value,
+        answers, comment: comment.value,
+      });
+    } catch {
+      msg.textContent = 'Reviews are unavailable right now.';
+      submit.disabled = false;
+      return;
+    }
+    submit.disabled = false;
     if (!r.ok) { msg.textContent = r.errors.join(' '); return; }
-    render(root, ctx);
+    await render(root, ctx);
   });
   form.appendChild(submit); form.appendChild(msg);
   return form;

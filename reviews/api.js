@@ -1,12 +1,11 @@
 // Backend adapter. 'mock' = local preview only (see backend-mock.js header).
-// 'supabase' is reserved for the account-owned real backend and is NOT implemented
-// here; selecting it before setup fails loudly rather than pretending to work.
+// 'supabase' = the account-owned real backend (backend-supabase.js); it ships
+// dark - while config.js's SUPABASE_URL/ANON_KEY are empty it fails loudly
+// rather than pretending to work. The supabase adapter is async; the mock is
+// sync; the UI awaits every call so both work.
 import { BACKEND } from './config.js';
 import * as mock from './backend-mock.js';
-
-function notConfigured() {
-  throw new Error('Supabase backend is not configured. The account-owned project, custom SMTP and Turnstile setup must happen first; use BACKEND="mock" for local preview.');
-}
+import * as supa from './backend-supabase.js';
 
 export const backend = BACKEND === 'mock' ? {
   kind: 'mock',
@@ -22,8 +21,14 @@ export const backend = BACKEND === 'mock' ? {
   moderate: mock.mockModerate,
 } : {
   kind: 'supabase',
-  isColbyEmail: mock.isColbyEmail,
-  sendCode: notConfigured, verifyCode: notConfigured, currentUser: notConfigured,
-  signOut: notConfigured, submitReview: notConfigured, publicStats: notConfigured,
-  myReviews: notConfigured, reportReview: notConfigured, moderate: notConfigured,
+  isColbyEmail: supa.isColbyEmail,
+  sendCode: supa.sendCode,
+  verifyCode: supa.verifyCode,
+  currentUser: supa.currentUser,
+  signOut: supa.signOut,
+  submitReview: supa.submitReview,
+  publicStats: supa.publicStats,
+  myReviews: supa.myReviews,
+  reportReview: supa.reportReview,
+  moderate: supa.moderate,
 };
