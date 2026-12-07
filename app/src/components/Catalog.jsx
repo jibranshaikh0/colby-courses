@@ -4,7 +4,7 @@ import { RMP_FAILED, EMPTY_FILTERS, filtersActive, filterCourses, groupHits, pat
 import CourseCard from './CourseCard.jsx';
 
 export default function Catalog({ courses, options, filters, setFilters, group, setGroup,
-                                  ratingsOk, dataError, reviewsOn, testMode }) {
+                                  ratingsOk, dataError, reviewsOn, testMode, termLabel }) {
   const deferred = useDeferredValue(filters);
   const hits = useMemo(() => filterCourses(courses, deferred), [courses, deferred]);
   const groups = useMemo(
@@ -61,12 +61,12 @@ export default function Catalog({ courses, options, filters, setFilters, group, 
             <span className="group-n">{g.cards.length} section{g.cards.length === 1 ? '' : 's'}</span>
           </h3>
           <div className="course-list">
-            {g.cards.map(c => <CourseCard key={String(c.workday_id)} course={c} reviewsOn={reviewsOn} testMode={testMode} />)}
+            {g.cards.map(c => <CourseCard key={String(c.workday_id)} course={c} reviewsOn={reviewsOn} testMode={testMode} termLabel={termLabel} />)}
           </div>
         </section>
       )) : (
         <div className="course-list">
-          {hits.map(c => <CourseCard key={String(c.workday_id)} course={c} reviewsOn={reviewsOn} testMode={testMode} />)}
+          {hits.map(c => <CourseCard key={String(c.workday_id)} course={c} reviewsOn={reviewsOn} testMode={testMode} termLabel={termLabel} />)}
         </div>
       )}
     </main>

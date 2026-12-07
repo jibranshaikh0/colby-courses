@@ -10,6 +10,8 @@ endpoint https://www.ratemyprofessors.com/graphql):
                              REDUCED snapshot, see RMP-ENRICHMENT-README.md - `--fetch` pulls the full set)
 
 Run `python3 build_rmp_enrichment.py` -> writes rmp-course-ratings-fall2026.json.
+Run `python3 build_rmp_enrichment.py --term spring2027` -> reads courses-spring2027.json,
+writes rmp-course-ratings-spring2027.json (same matching rules, any term).
 Run `python3 build_rmp_enrichment.py --fetch` to re-pull raw inputs from RMP (network).
 Paths resolve relative to this script, so it can be run from any directory.
 """
@@ -152,11 +154,11 @@ def make_matcher(by_last):
         return None, 'lastname-only'
     return match
 
-def build():
+def build(term='fall2026'):
     def load(name):
         with open(path(name), encoding='utf-8') as f:
             return json.load(f)
-    courses = load('courses-fall2026.json')
+    courses = load(f'courses-{term}.json')
     teachers = [e['node'] for e in load('rmp_teachers.json')['data']['search']['teachers']['edges']]
     raw_reviews = load('rmp_reviews.json')
 
@@ -255,7 +257,7 @@ def build():
                          'course_code': ccode, 'professors': profs})
         if any(p.get('course_review_count', 0) > 0 for p in profs): sec_covered += 1
 
-    with open(path('rmp-course-ratings-fall2026.json'), 'w', encoding='utf-8') as f:
+    with open(path(f'rmp-course-ratings-{term}.json'), 'w', encoding='utf-8') as f:
         json.dump(enriched, f, indent=1)
     fall = sum(len(v) for (n,cc),v in pair.items() if cc in valid)
     taught = {(n, wd_code(c)) for c in courses for n in (c.get('Instructors') or [])}
@@ -269,10 +271,15 @@ def build():
     print('snapshot profiles / reviews in rmp_reviews.json:', len(raw_reviews), '/', sum(len(v) for v in raw_reviews.values()))
     print('snapshot profiles not used by any usable match:', sum(1 for rid in snap if rid not in used_ids))
     print('duplicate review ids inside snapshot profiles:', dup_review_ids)
-    print('usable-match reviews on any Fall-2026 course code:', fall)
+    print(f'usable-match reviews on any {term} course code:', fall)
     print('rated professor-course pairs taught this term / their reviews:', len(rated_pairs), '/', sum(len(v) for v in rated_pairs.values()))
     print('sections with >=1 course-pair review:', sec_covered, '/', len(courses))
 
 if __name__ == '__main__':
+    term = 'fall2026'
+    if '--term' in sys.argv:
+        term = sys.argv[sys.argv.index('--term') + 1]
+        if not re.fullmatch(r'[a-z0-9-]+', term):
+            sys.exit(f'--term must be a slug like fall2026 or spring2027, got: {term!r}')
     if '--fetch' in sys.argv: fetch()
-    else: build()
+    else: build(term)

@@ -2,8 +2,9 @@
 // script (repo-root index.html). No DOM, no React: every function takes data
 // and returns data, so the React components stay thin.
 
-export const DATA = 'data/courses-fall2026.json';
-export const RMP = 'data/rmp-course-ratings-fall2026.json';
+export const TERMS_MANIFEST = 'data/terms.json';
+export const dataUrl = term => `data/courses-${term}.json`;
+export const rmpUrl = term => `data/rmp-course-ratings-${term}.json`;
 export const RMP_FAILED = 'RateMyProfessors ratings could not be loaded, so sections are shown without ratings. Course data is unaffected.';
 const STATUS = new Set(['Open', 'Waitlist', 'Closed']);
 export const NO_MEETING = 'No meeting time listed';

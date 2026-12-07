@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { REVIEWS_ENABLED } from '@reviews/config.js';
-import { DATA, RMP, RMP_FAILED, EMPTY_FILTERS, normalize, rated, orderPatterns,
+import { TERMS_MANIFEST, dataUrl, rmpUrl, RMP_FAILED, EMPTY_FILTERS, normalize, rated, orderPatterns,
          fillOptions, subjectLabel, patternLabel, computeStats } from './catalog.js';
 import { devPreview, testRequested } from './main.jsx';
 import TopNav from './components/TopNav.jsx';
@@ -11,9 +11,17 @@ import { TestBanner, TestGate, stripTestParam, TEST_OPTIN_KEY } from './componen
 
 const TEST_OPTIN = TEST_OPTIN_KEY;
 
+const DEFAULT_TERM = 'fall2026';
 function routeParams() {
   const h = location.hash;
   return /^#catalog(\?|$)/.test(h) ? new URLSearchParams(h.split('?')[1] || '') : null;
+}
+// The term rides in the hash on both views: #catalog?term=spring2027&q=... and #?term=spring2027.
+function hashTerm() {
+  const h = location.hash;
+  const qi = h.indexOf('?');
+  if (qi < 0) return DEFAULT_TERM;
+  return new URLSearchParams(h.slice(qi + 1)).get('term') || DEFAULT_TERM;
 }
 
 async function getJSON(url) {
@@ -44,15 +52,30 @@ export default function App() {
   const [courses, setCourses] = useState([]);
   const [ratingsOk, setRatingsOk] = useState(true);
   const [dataError, setDataError] = useState(null);
-  const [term, setTerm] = useState('');
   const [options, setOptions] = useState({ subjects: [], tags: [], patterns: [], patternOrder: [] });
 
   // Route + filter state. Views: no hash = landing; "#catalog" = catalog with its
   // current state; "#catalog?..." = fresh catalog view (filters reset, then
   // q / group=pattern / rated=1 applied).
   const [view, setView] = useState(() => routeParams() ? 'catalog' : 'landing');
+  const [term, setTerm] = useState(() => hashTerm());
+  const [terms, setTerms] = useState([{ id: DEFAULT_TERM, label: 'Fall 2026' }]);
   const [filters, setFilters] = useState(EMPTY_FILTERS);
   const [group, setGroup] = useState('');
+
+  // Switching terms: keep the view, reset filters/grouping, retarget the hash.
+  const changeTerm = useCallback((t) => {
+    if (!t || t === term) return;
+    const h = location.hash;
+    const base = /^#catalog(\?|$)/.test(h) ? '#catalog' : '#';
+    const p = new URLSearchParams(h.includes('?') ? h.slice(h.indexOf('?') + 1) : '');
+    if (t === DEFAULT_TERM) p.delete('term'); else p.set('term', t);
+    const qs = p.toString();
+    location.hash = qs ? base + '?' + qs : base;
+    setTerm(t);
+    setFilters(EMPTY_FILTERS);
+    setGroup('');
+  }, [term]);
 
   const applyRoute = useCallback((p) => {
     if (!p) { setView('landing'); return; }
@@ -68,16 +91,37 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    const onHash = () => { applyRoute(routeParams()); window.scrollTo(0, 0); };
+    const onHash = () => {
+      applyRoute(routeParams());
+      const t = hashTerm();
+      setTerm(prev => {
+        if (t === prev) return prev;
+        setFilters(EMPTY_FILTERS);
+        setGroup('');
+        return t;
+      });
+      window.scrollTo(0, 0);
+    };
     window.addEventListener('hashchange', onHash);
     applyRoute(routeParams()); // initial load: honor #catalog?q=... params
     return () => window.removeEventListener('hashchange', onHash);
   }, [applyRoute]);
 
+  // Term manifest drives the switcher; a term without data files stays hidden
+  // until its data lands.
+  useEffect(() => {
+    getJSON(TERMS_MANIFEST).then(list => {
+      if (Array.isArray(list) && list.length && list.every(t => t && t.id && t.label)) setTerms(list);
+    }).catch(() => { /* fall back to the built-in Fall-only list */ });
+  }, []);
+
   // Data loading, ported from init(): ratings are optional and never block the
-  // course list; course-data failure is reported in both views.
+  // course list; course-data failure is reported in both views. Reloads per term.
   useEffect(() => {
     let cancelled = false;
+    const DATA = dataUrl(term), RMP = rmpUrl(term);
+    setCourses([]);
+    setDataError(null);
     (async () => {
       const ratings = getJSON(RMP).then(d => {
         if (!Array.isArray(d)) throw new Error('unexpected ratings format');
@@ -88,7 +132,7 @@ export default function App() {
         data = await getJSON(DATA);
         if (!Array.isArray(data)) throw new Error('unexpected data format');
       } catch (e) {
-        if (!cancelled) setDataError('Could not load course data (' + DATA + '): ' + e.message + '. Please reload the page.');
+        if (!cancelled) setDataError('Could not load course data for this term (' + DATA + '): ' + e.message + '. Please reload the page.');
         return;
       }
       if (!data.length) {
@@ -104,7 +148,6 @@ export default function App() {
       const patternOrder = orderPatterns(built);
       setCourses(built);
       setRatingsOk(r.ok);
-      setTerm(String(built[0]?.['Starting Academic Period'] ?? ''));
       setOptions({
         subjects: fillOptions(built.map(c => c.subject), subjectLabel),
         tags: fillOptions(built.flatMap(c => c._tags)),
@@ -113,10 +156,11 @@ export default function App() {
       });
     })();
     return () => { cancelled = true; };
-  }, []);
+  }, [term]);
 
   const stats = useMemo(() => computeStats(courses, ratingsOk), [courses, ratingsOk]);
   const loaded = courses.length > 0;
+  const termLabel = (terms.find(t => t.id === term) || {}).label || term;
 
   return (
     <div className={view === 'landing' ? 'is-landing' : ''}>
@@ -131,14 +175,14 @@ export default function App() {
           onLeave={stripTestParam}
         />
       )}
-      <TopNav />
+      <TopNav terms={terms} term={term} onTerm={changeTerm} />
       {view === 'landing' ? (
-        <Landing term={term} stats={stats} ratingsOk={ratingsOk} dataError={dataError} loaded={loaded} />
+        <Landing term={termLabel} stats={stats} ratingsOk={ratingsOk} dataError={dataError} loaded={loaded} />
       ) : (
         <Catalog
           courses={courses} options={options} filters={filters} setFilters={setFilters}
           group={group} setGroup={setGroup} ratingsOk={ratingsOk} dataError={dataError}
-          reviewsOn={reviewsActive || testMode} testMode={testMode}
+          reviewsOn={reviewsActive || testMode} testMode={testMode} termLabel={termLabel}
         />
       )}
       <Footer />

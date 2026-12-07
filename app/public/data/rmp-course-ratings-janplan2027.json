@@ -1,0 +1,2197 @@
+[
+ {
+  "workday_id": "15194$71738",
+  "section": "AM 117-JP - Fundamentals of Screenwriting",
+  "subject": "AM",
+  "number": "117",
+  "section_code": "JP",
+  "course_code": "AM117",
+  "professors": [
+   {
+    "name": "Wayne Wilson",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71999",
+  "section": "AM 297A-JP - America in the Atomic Age",
+  "subject": "AM",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "AM297A",
+  "professors": [
+   {
+    "name": "Heather Jahrling",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72017",
+  "section": "AM 297B-JP - Technology and the City",
+  "subject": "AM",
+  "number": "297B",
+  "section_code": "JP",
+  "course_code": "AM297B",
+  "professors": [
+   {
+    "name": "Matthew Goldman",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72389",
+  "section": "AR 117-JP-A - Introduction to Art Conservation and Preservation",
+  "subject": "AR",
+  "number": "117",
+  "section_code": "JP-A",
+  "course_code": "AR117",
+  "professors": [
+   {
+    "name": "Nina Roth-Wells",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71735",
+  "section": "AR 131J-JP_A - Introduction to Studio Art",
+  "subject": "AR",
+  "number": "131J",
+  "section_code": "JP_A",
+  "course_code": "AR131J",
+  "professors": [
+   {
+    "name": "Luke Johnson",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$73021",
+  "section": "AR 136-JP_C - Introduction to Digital Media Design",
+  "subject": "AR",
+  "number": "136",
+  "section_code": "JP_C",
+  "course_code": "AR136",
+  "professors": [
+   {
+    "name": "Dave Jacobson",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71737",
+  "section": "AR 214-JP - China's Cultural Revolution: Visual Culture",
+  "subject": "AR",
+  "number": "214",
+  "section_code": "JP",
+  "course_code": "AR214",
+  "professors": [
+   {
+    "name": "Melissa Walt",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71900",
+  "section": "AR 297A-JP - Art & Invention: A History of the Printed Image",
+  "subject": "AR",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "AR297A",
+  "professors": [
+   {
+    "name": "Luke Johnson",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72494",
+  "section": "AR 297P-JP_A - Designing Narratives: Text & Image",
+  "subject": "AR",
+  "number": "297P",
+  "section_code": "JP_A",
+  "course_code": "AR297P",
+  "professors": [
+   {
+    "name": "Alex Nelson",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72027",
+  "section": "AY 197B-JP - The Archeology of Food",
+  "subject": "AY",
+  "number": "197B",
+  "section_code": "JP",
+  "course_code": "AY197B",
+  "professors": [
+   {
+    "name": "Justin Reamer",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71788",
+  "section": "BC 366-A - Biochemistry of the Cell Laboratory",
+  "subject": "BC",
+  "number": "366",
+  "section_code": "A",
+  "course_code": "BC366",
+  "professors": [
+   {
+    "name": "Ron Peck",
+    "rmp_name": "Ron Peck",
+    "rmp_id": "VGVhY2hlci0xOTM3MjUy",
+    "department": "Biology",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71720",
+  "section": "BI 118J-JP - Sustainable Agriculture and Food Systems",
+  "subject": "BI",
+  "number": "118J",
+  "section_code": "JP",
+  "course_code": "BI118J",
+  "professors": [
+   {
+    "name": "Andrew Marshall",
+    "rmp_name": "Andrew Marshall",
+    "rmp_id": "VGVhY2hlci0yNzUxNjg2",
+    "department": "Biology",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71831",
+  "section": "BI 197D-JP - Dam Removal, Fish Restoration, and the Genetics of Recovery.",
+  "subject": "BI",
+  "number": "197D",
+  "section_code": "JP",
+  "course_code": "BI197D",
+  "professors": [
+   {
+    "name": "Caroline Tupper",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71832",
+  "section": "BI 297C-JP - JAX Solving Biomedical Problems with Data Science",
+  "subject": "BI",
+  "number": "297C",
+  "section_code": "JP",
+  "course_code": "BI297C",
+  "professors": [
+   {
+    "name": "Danielle Presgraves",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71733",
+  "section": "BI 347-JP - Comparative Developmental Cell Biology",
+  "subject": "BI",
+  "number": "347",
+  "section_code": "JP",
+  "course_code": "BI347",
+  "professors": [
+   {
+    "name": "Johanna van Oers",
+    "rmp_name": "Johanna Van Oers",
+    "rmp_id": "VGVhY2hlci0zMDM5NDQ3",
+    "department": "Biology",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71833",
+  "section": "CE 120-A - Politics, Policy, and Persuasion: How a Bill Becomes Law (or not)",
+  "subject": "CE",
+  "number": "120",
+  "section_code": "A",
+  "course_code": "CE120",
+  "professors": [
+   {
+    "name": "Matt Moonen",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71949",
+  "section": "CH 297A-JP - Chemistry of Cosmetics",
+  "subject": "CH",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "CH297A",
+  "professors": [
+   {
+    "name": "Vicky Hepburn",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71834",
+  "section": "CI 211-A - Gender and Contemporary Horror Cinema",
+  "subject": "CI",
+  "number": "211",
+  "section_code": "A",
+  "course_code": "CI211",
+  "professors": [
+   {
+    "name": "Qian Zhang",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71835",
+  "section": "CL 197C-JP - Olympians to Gladiators",
+  "subject": "CL",
+  "number": "197C",
+  "section_code": "JP",
+  "course_code": "CL197C",
+  "professors": [
+   {
+    "name": "David Wright",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71836",
+  "section": "EA 211-JP - Japanese Wonderlands in Fiction and Film",
+  "subject": "EA",
+  "number": "211",
+  "section_code": "JP",
+  "course_code": "EA211",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71781",
+  "section": "EA 214-A - China's Cultural Revolution: Visual Culture",
+  "subject": "EA",
+  "number": "214",
+  "section_code": "A",
+  "course_code": "EA214",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71736",
+  "section": "EA 214-JP - China's Cultural Revolution: Visual Culture",
+  "subject": "EA",
+  "number": "214",
+  "section_code": "JP",
+  "course_code": "EA214",
+  "professors": [
+   {
+    "name": "Melissa Walt",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71740",
+  "section": "EC 171-JP - Global Financial Markets",
+  "subject": "EC",
+  "number": "171",
+  "section_code": "JP",
+  "course_code": "EC171",
+  "professors": [
+   {
+    "name": "John Atkinson",
+    "excluded": true,
+    "reason": "reviews-not-in-snapshot",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71837",
+  "section": "EC 297C-JP - Topics and Methods in Economic History",
+  "subject": "EC",
+  "number": "297C",
+  "section_code": "JP",
+  "course_code": "EC297C",
+  "professors": [
+   {
+    "name": "Jason Dunn",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71820",
+  "section": "EC 297D-JP - Labor Markets in Developing Countries",
+  "subject": "EC",
+  "number": "297D",
+  "section_code": "JP",
+  "course_code": "EC297D",
+  "professors": [
+   {
+    "name": "Paula Jaramillo",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71782",
+  "section": "ED 339-A - Learning to Read, Reading to Learn",
+  "subject": "ED",
+  "number": "339",
+  "section_code": "A",
+  "course_code": "ED339",
+  "professors": [
+   {
+    "name": "Pei Pei Liu",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71742",
+  "section": "ED 351J-JP - Practicum in Education",
+  "subject": "ED",
+  "number": "351J",
+  "section_code": "JP",
+  "course_code": "ED351J",
+  "professors": [
+   {
+    "name": "Brian Wedge",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71741",
+  "section": "ED 374J-JP - Educating All Learners in Inclusive Classrooms",
+  "subject": "ED",
+  "number": "374J",
+  "section_code": "JP",
+  "course_code": "ED374J",
+  "professors": [
+   {
+    "name": "Sherry Pineau Brown",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71839",
+  "section": "EN 349-JP - Sonnets: History, Theory, and Practice",
+  "subject": "EN",
+  "number": "349",
+  "section_code": "JP",
+  "course_code": "EN349",
+  "professors": [
+   {
+    "name": "Mary Ellis Gibson",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71960",
+  "section": "ER 197-JP - Atmosphere in Action: An Introduction to Weather and Climate",
+  "subject": "ER",
+  "number": "197",
+  "section_code": "JP",
+  "course_code": "ER197",
+  "professors": [
+   {
+    "name": "Tom Whittaker",
+    "rmp_name": "Tom Whittaker",
+    "rmp_id": "VGVhY2hlci0zMDY3NzEy",
+    "department": "Geology",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71728",
+  "section": "ER 264-JP - Principles of Ocean Science",
+  "subject": "ER",
+  "number": "264",
+  "section_code": "JP",
+  "course_code": "ER264",
+  "professors": [
+   {
+    "name": "Karen Stamiezkin",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71822",
+  "section": "ES 197A-JP - Rivers in Science and Art: The Kennebec and the Damariscotta",
+  "subject": "ES",
+  "number": "197A",
+  "section_code": "JP",
+  "course_code": "ES197A",
+  "professors": [
+   {
+    "name": "Antonia Sohns",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71840",
+  "section": "ES 197B-JP - Natural and Cultural History of the Gulf of Maine",
+  "subject": "ES",
+  "number": "197B",
+  "section_code": "JP",
+  "course_code": "ES197B",
+  "professors": [
+   {
+    "name": "Bruce Borque",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71727",
+  "section": "ES 214J-JP - Introduction to GIS and Spatial Analysis",
+  "subject": "ES",
+  "number": "214J",
+  "section_code": "JP",
+  "course_code": "ES214J",
+  "professors": [
+   {
+    "name": "Manny Gimond",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71725",
+  "section": "ES 220-JP - Can We Get There From Here? A Roadmap for the Energy Transition",
+  "subject": "ES",
+  "number": "220",
+  "section_code": "JP",
+  "course_code": "ES220",
+  "professors": [
+   {
+    "name": "John Gardner",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71957",
+  "section": "ES 246-JP - Ocean Forecasting: AI, Ecology, and Data Justice on the Seas",
+  "subject": "ES",
+  "number": "246",
+  "section_code": "JP",
+  "course_code": "ES246",
+  "professors": [
+   {
+    "name": "Nicholas Record",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71729",
+  "section": "ES 264-JP - Principles of Ocean Science",
+  "subject": "ES",
+  "number": "264",
+  "section_code": "JP",
+  "course_code": "ES264",
+  "professors": [
+   {
+    "name": "Karen Stamiezkin",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71845",
+  "section": "ES 397C-JP - Indigenous Knowledge and Research Methodologies",
+  "subject": "ES",
+  "number": "397C",
+  "section_code": "JP",
+  "course_code": "ES397C",
+  "professors": [
+   {
+    "name": "Nolan Alvater",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71842",
+  "section": "GO 197B-JP - Constitutional and Civil Rights Issues In Police Conduct Disputes.",
+  "subject": "GO",
+  "number": "197B",
+  "section_code": "JP",
+  "course_code": "GO197B",
+  "professors": [
+   {
+    "name": "J. Michael McGuinness",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71823",
+  "section": "GO 229-JP - Introduction to the U.S. Legal System",
+  "subject": "GO",
+  "number": "229",
+  "section_code": "JP",
+  "course_code": "GO229",
+  "professors": [
+   {
+    "name": "Jeffrey Thaler",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72019",
+  "section": "GO 242-JP - American Politics and Film",
+  "subject": "GO",
+  "number": "242",
+  "section_code": "JP",
+  "course_code": "GO242",
+  "professors": [
+   {
+    "name": "Tizoc Chavez",
+    "rmp_name": "Tizoc Chavez",
+    "rmp_id": "VGVhY2hlci0zMTUxMzkz",
+    "department": "History",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71912",
+  "section": "GO 297B-JP - Film and Revolution: American Politics of the 1960s and 1970s",
+  "subject": "GO",
+  "number": "297B",
+  "section_code": "JP",
+  "course_code": "GO297B",
+  "professors": [
+   {
+    "name": "Volker Schmitz",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71841",
+  "section": "GO 297C-JP - Polarization in American Politics",
+  "subject": "GO",
+  "number": "297C",
+  "section_code": "JP",
+  "course_code": "GO297C",
+  "professors": [
+   {
+    "name": "Lukas Alexander",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72320",
+  "section": "GO 483J-JP_C - Honors Workshop",
+  "subject": "GO",
+  "number": "483J",
+  "section_code": "JP_C",
+  "course_code": "GO483J",
+  "professors": [
+   {
+    "name": "Joseph Reisert",
+    "rmp_name": "Joseph R. Reisert",
+    "rmp_id": "VGVhY2hlci0xODk0OTI=",
+    "department": "Government",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72275",
+  "section": "GO 483J-JP_E - Honors Workshop",
+  "subject": "GO",
+  "number": "483J",
+  "section_code": "JP_E",
+  "course_code": "GO483J",
+  "professors": [
+   {
+    "name": "Carrie LeVan",
+    "rmp_name": "Carrie LeVan",
+    "rmp_id": "VGVhY2hlci0yNDUzMjEz",
+    "department": "Government",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72310",
+  "section": "GO 483J-JP_J - Honors Workshop",
+  "subject": "GO",
+  "number": "483J",
+  "section_code": "JP_J",
+  "course_code": "GO483J",
+  "professors": [
+   {
+    "name": "Nazli Konya",
+    "rmp_name": "Nazli Konya",
+    "rmp_id": "VGVhY2hlci0yODI0ODE4",
+    "department": "Government",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71843",
+  "section": "GS 297C-JP - Capitalism and the Ocean",
+  "subject": "GS",
+  "number": "297C",
+  "section_code": "JP",
+  "course_code": "GS297C",
+  "professors": [
+   {
+    "name": "Zhen Jiang Stefan James Yong",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71844",
+  "section": "GS 297D-JP - Global Islam",
+  "subject": "GS",
+  "number": "297D",
+  "section_code": "JP",
+  "course_code": "GS297D",
+  "professors": [
+   {
+    "name": "Tanzeen R. Doha",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71723",
+  "section": "HI 226-JP - Cities from Scratch: A Global History of New Towns",
+  "subject": "HI",
+  "number": "226",
+  "section_code": "JP",
+  "course_code": "HI226",
+  "professors": [
+   {
+    "name": "Jesse Meredith",
+    "excluded": true,
+    "reason": "reviews-not-in-snapshot",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72007",
+  "section": "HI 297A-JP - America in the Atomic Age",
+  "subject": "HI",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "HI297A",
+  "professors": [
+   {
+    "name": "Heather Jahrling",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71824",
+  "section": "HI 297F-JP - Rum, Sodomy, and the Lash: Social History and the Sailing Navy",
+  "subject": "HI",
+  "number": "297F",
+  "section_code": "JP",
+  "course_code": "HI297F",
+  "professors": [
+   {
+    "name": "Billy Maines",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71890",
+  "section": "JP 103-JP - Pre-Health Academy",
+  "subject": "JP",
+  "number": "103",
+  "section_code": "JP",
+  "course_code": "JP103",
+  "professors": [
+   {
+    "name": "Christina Lincoln",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71889",
+  "section": "JP 106-JP - Furniture Making",
+  "subject": "JP",
+  "number": "106",
+  "section_code": "JP",
+  "course_code": "JP106",
+  "professors": [
+   {
+    "name": "Daniel Camann",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71905",
+  "section": "JP 107-JP - Blacksmithing",
+  "subject": "JP",
+  "number": "107",
+  "section_code": "JP",
+  "course_code": "JP107",
+  "professors": [
+   {
+    "name": "Nicholas Rossi",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71914",
+  "section": "JP 110-JP - Food Ecology",
+  "subject": "JP",
+  "number": "110",
+  "section_code": "JP",
+  "course_code": "JP110",
+  "professors": [
+   {
+    "name": "Diane Hastings",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71918",
+  "section": "JP 112-JP - The Art of Maine",
+  "subject": "JP",
+  "number": "112",
+  "section_code": "JP",
+  "course_code": "JP112",
+  "professors": [
+   {
+    "name": "Michael Branca",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71919",
+  "section": "JP 121-JP - \"Dare Skyward\" Flying: Ingenuity, Practicality, and Adventures in Life",
+  "subject": "JP",
+  "number": "121",
+  "section_code": "JP",
+  "course_code": "JP121",
+  "professors": [
+   {
+    "name": "Warren Claytor",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71941",
+  "section": "JP 123-JP - Art of the M&A Deal",
+  "subject": "JP",
+  "number": "123",
+  "section_code": "JP",
+  "course_code": "JP123",
+  "professors": [
+   {
+    "name": "Mike McHale",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71920",
+  "section": "JP 138-JP - Entertainment Journalism: Write About Pop Culture That You Love",
+  "subject": "JP",
+  "number": "138",
+  "section_code": "JP",
+  "course_code": "JP138",
+  "professors": [
+   {
+    "name": "Ryan Britt",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71927",
+  "section": "JP 139-JP-A - The Art and Challenge of Leadership",
+  "subject": "JP",
+  "number": "139",
+  "section_code": "JP-A",
+  "course_code": "JP139",
+  "professors": [
+   {
+    "name": "James Theriault",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71921",
+  "section": "JP 139-JP-B - The Art and Challenge of Leadership",
+  "subject": "JP",
+  "number": "139",
+  "section_code": "JP-B",
+  "course_code": "JP139",
+  "professors": [
+   {
+    "name": "James Theriault",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71896",
+  "section": "JP 147-JP - LSAT Preparation",
+  "subject": "JP",
+  "number": "147",
+  "section_code": "JP",
+  "course_code": "JP147",
+  "professors": [
+   {
+    "name": "Benjamin Paris",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71922",
+  "section": "JP 150-JP - Writing About Sickness and Health",
+  "subject": "JP",
+  "number": "150",
+  "section_code": "JP",
+  "course_code": "JP150",
+  "professors": [
+   {
+    "name": "Steven Langan",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71923",
+  "section": "JP 151-JP - Water and Sanitation in Developing Communities",
+  "subject": "JP",
+  "number": "151",
+  "section_code": "JP",
+  "course_code": "JP151",
+  "professors": [
+   {
+    "name": "Danielle Wain",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71877",
+  "section": "JP 152-JP - Writing and Illustrating a Picture Book: How to Listen So Your Book Will Talk",
+  "subject": "JP",
+  "number": "152",
+  "section_code": "JP",
+  "course_code": "JP152",
+  "professors": [
+   {
+    "name": "Charlotte Agell",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71924",
+  "section": "JP 159-JP - Biology for Life",
+  "subject": "JP",
+  "number": "159",
+  "section_code": "JP",
+  "course_code": "JP159",
+  "professors": [
+   {
+    "name": "Arthur Campbell",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71913",
+  "section": "JP 160-JP - Exile and Belonging in Fiction, Memoir, Poetry and Graphic Novel",
+  "subject": "JP",
+  "number": "160",
+  "section_code": "JP",
+  "course_code": "JP160",
+  "professors": [
+   {
+    "name": "Beatrix Gates",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71947",
+  "section": "JP 160-JP-B - Exile and Belonging in Fiction, Memoir, Poetry and Graphic Novel",
+  "subject": "JP",
+  "number": "160",
+  "section_code": "JP-B",
+  "course_code": "JP160",
+  "professors": [
+   {
+    "name": "Beatrix Gates",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71880",
+  "section": "JP 163-JP - Introduction to Animal-Assisted Intervention",
+  "subject": "JP",
+  "number": "163",
+  "section_code": "JP",
+  "course_code": "JP163",
+  "professors": [
+   {
+    "name": "Amy Bahr",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71948",
+  "section": "JP 163-JP-B - Introduction to Animal-Assisted Intervention",
+  "subject": "JP",
+  "number": "163",
+  "section_code": "JP-B",
+  "course_code": "JP163",
+  "professors": [
+   {
+    "name": "Amy Bahr",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71928",
+  "section": "JP 165-JP - Make Advertising That Doesn't Suck!",
+  "subject": "JP",
+  "number": "165",
+  "section_code": "JP",
+  "course_code": "JP165",
+  "professors": [
+   {
+    "name": "Graham Nelson",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71929",
+  "section": "JP 166-JP - Mindful Photography: Exploring the Inner Landscape",
+  "subject": "JP",
+  "number": "166",
+  "section_code": "JP",
+  "course_code": "JP166",
+  "professors": [
+   {
+    "name": "Ned Warner",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71876",
+  "section": "JP 197A-JP - The Art of Rhythm: Embodied Time, Practice, and Performance",
+  "subject": "JP",
+  "number": "197A",
+  "section_code": "JP",
+  "course_code": "JP197A",
+  "professors": [
+   {
+    "name": "Brian Adler",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71884",
+  "section": "JP 197B-JP - Designing Your Future: A Life Design Experience",
+  "subject": "JP",
+  "number": "197B",
+  "section_code": "JP",
+  "course_code": "JP197B",
+  "professors": [
+   {
+    "name": "Beth Throne",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71894",
+  "section": "JP 197D-JP - What\u2019s Love Got to Do With It? Romance, Power, and the Disney Princess",
+  "subject": "JP",
+  "number": "197D",
+  "section_code": "JP",
+  "course_code": "JP197D",
+  "professors": [
+   {
+    "name": "Farrah Douglas",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71885",
+  "section": "JP 197F-JP - Cultivating Leisure",
+  "subject": "JP",
+  "number": "197F",
+  "section_code": "JP",
+  "course_code": "JP197F",
+  "professors": [
+   {
+    "name": "Rob Lester",
+    "rmp_name": "Rob Lester",
+    "rmp_id": "VGVhY2hlci0yMDk0NDU1",
+    "department": "Economics",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71906",
+  "section": "JP 197G-JP - Storytelling in Sports",
+  "subject": "JP",
+  "number": "197G",
+  "section_code": "JP",
+  "course_code": "JP197G",
+  "professors": [
+   {
+    "name": "Roman Stubbs",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71911",
+  "section": "JP 197H-JP - Nobel Prizes: The History of Chemistry from the Early 1900s to Today",
+  "subject": "JP",
+  "number": "197H",
+  "section_code": "JP",
+  "course_code": "JP197H",
+  "professors": [
+   {
+    "name": "Skylar Norman",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71950",
+  "section": "JP 197J-JP - Introduction to Biosecurity",
+  "subject": "JP",
+  "number": "197J",
+  "section_code": "JP",
+  "course_code": "JP197J",
+  "professors": [
+   {
+    "name": "Ian Hepburn",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71959",
+  "section": "JP 197K-JP - The Ethics of Transplantation",
+  "subject": "JP",
+  "number": "197K",
+  "section_code": "JP",
+  "course_code": "JP197K",
+  "professors": [
+   {
+    "name": "Jennifer Verbesey",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71898",
+  "section": "JP 210-JP - Introduction to 3D Design Strategies",
+  "subject": "JP",
+  "number": "210",
+  "section_code": "JP",
+  "course_code": "JP210",
+  "professors": [
+   {
+    "name": "Jesse Potts",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71904",
+  "section": "JP 211-JP - Communicating in a Crisis",
+  "subject": "JP",
+  "number": "211",
+  "section_code": "JP",
+  "course_code": "JP211",
+  "professors": [
+   {
+    "name": "Nirav Shah",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$73046",
+  "section": "JP 214-JP_A - The Art of Perception",
+  "subject": "JP",
+  "number": "214",
+  "section_code": "JP_A",
+  "course_code": "JP214",
+  "professors": [
+   {
+    "name": "Angel Abreu",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71901",
+  "section": "JP 216-JP - The Radical Stitch: Personal Practice and Social Engagement in the Textile Arts",
+  "subject": "JP",
+  "number": "216",
+  "section_code": "JP",
+  "course_code": "JP216",
+  "professors": [
+   {
+    "name": "Katherine Ferrier",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71984",
+  "section": "JP 237-JP - Advocating for the Environment",
+  "subject": "JP",
+  "number": "237",
+  "section_code": "JP",
+  "course_code": "JP237",
+  "professors": [
+   {
+    "name": "Pete Didisheim",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71925",
+  "section": "JP 250-JP - Imagining Maine: Art, Literature, Photography, and Popular Culture",
+  "subject": "JP",
+  "number": "250",
+  "section_code": "JP",
+  "course_code": "JP250",
+  "professors": [
+   {
+    "name": "Margaret Creighton",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71886",
+  "section": "JP 258-JP - Social Impact Lab: Design and Systems Thinking",
+  "subject": "JP",
+  "number": "258",
+  "section_code": "JP",
+  "course_code": "JP258",
+  "professors": [
+   {
+    "name": "Pandit Mami",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71938",
+  "section": "JP 297B-JP - Computer-Aided Design Studio",
+  "subject": "JP",
+  "number": "297B",
+  "section_code": "JP",
+  "course_code": "JP297B",
+  "professors": [
+   {
+    "name": "Jim Thurston",
+    "excluded": true,
+    "reason": "reviews-not-in-snapshot",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71915",
+  "section": "JP 297C-JP - Leadership by Design",
+  "subject": "JP",
+  "number": "297C",
+  "section_code": "JP",
+  "course_code": "JP297C",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71903",
+  "section": "JP 297D-JP - Applied Problem Solving in Professional Settings",
+  "subject": "JP",
+  "number": "297D",
+  "section_code": "JP",
+  "course_code": "JP297D",
+  "professors": [
+   {
+    "name": "Thomas Ryan",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71910",
+  "section": "JP 297F-JP - From Dorm Room to Exit: Launching, Funding & Selling a Startup",
+  "subject": "JP",
+  "number": "297F",
+  "section_code": "JP",
+  "course_code": "JP297F",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71909",
+  "section": "JP 297G-JP - Introduction to Content Creation",
+  "subject": "JP",
+  "number": "297G",
+  "section_code": "JP",
+  "course_code": "JP297G",
+  "professors": [
+   {
+    "name": "Emily Duncan",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71908",
+  "section": "JP 297H-JP - Starlight, Shackleton, and Finding Our Way: An Introduction to Celestial Navigation",
+  "subject": "JP",
+  "number": "297H",
+  "section_code": "JP",
+  "course_code": "JP297H",
+  "professors": [
+   {
+    "name": "Justin Dimmel",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71883",
+  "section": "JP 297J-JP - Collectives, Communes and Communities: Experiments in Social Forms",
+  "subject": "JP",
+  "number": "297J",
+  "section_code": "JP",
+  "course_code": "JP297J",
+  "professors": [
+   {
+    "name": "Zach Rewinski",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71881",
+  "section": "JP 297L-JP - History of Economic Thought",
+  "subject": "JP",
+  "number": "297L",
+  "section_code": "JP",
+  "course_code": "JP297L",
+  "professors": [
+   {
+    "name": "Zohal Barsi",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71958",
+  "section": "JP 297Q-JP - Leadership by Design",
+  "subject": "JP",
+  "number": "297Q",
+  "section_code": "JP",
+  "course_code": "JP297Q",
+  "professors": [
+   {
+    "name": "Will Schnabel",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72481",
+  "section": "JP 297V-JP - Colby Voices: Exploring Campus through Storytelling and Media",
+  "subject": "JP",
+  "number": "297V",
+  "section_code": "JP",
+  "course_code": "JP297V",
+  "professors": [
+   {
+    "name": "Rebecca Taylor",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72589",
+  "section": "JP 297X-JP - Securities Industry Essentials Exam Prep",
+  "subject": "JP",
+  "number": "297X",
+  "section_code": "JP",
+  "course_code": "JP297X",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71983",
+  "section": "JP 340-JP - Investigative Journalism and its Role in Policymaking",
+  "subject": "JP",
+  "number": "340",
+  "section_code": "JP",
+  "course_code": "JP340",
+  "professors": [
+   {
+    "name": "Krista Brown",
+    "excluded": true,
+    "reason": "reviews-not-in-snapshot",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71930",
+  "section": "JS 221J-JP - The Jews of Maine",
+  "subject": "JS",
+  "number": "221J",
+  "section_code": "JP",
+  "course_code": "JS221J",
+  "professors": [
+   {
+    "name": "Melissa Martens",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71718",
+  "section": "MA 120-JP - Calculus with Pre-Calculus II",
+  "subject": "MA",
+  "number": "120",
+  "section_code": "JP",
+  "course_code": "MA120",
+  "professors": [
+   {
+    "name": "Nora Youngs",
+    "rmp_name": "Nora Youngs",
+    "rmp_id": "VGVhY2hlci0yMjMyNDI4",
+    "department": "Mathematics",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72571",
+  "section": "MU 091J-JP_C0 - Guitar",
+  "subject": "MU",
+  "number": "091J",
+  "section_code": "JP_C0",
+  "course_code": "MU091J",
+  "professors": [
+   {
+    "name": "Mark Leighton",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$73386",
+  "section": "MU 091J-JP_F0 - Viola/Violin",
+  "subject": "MU",
+  "number": "091J",
+  "section_code": "JP_F0",
+  "course_code": "MU091J",
+  "professors": [
+   {
+    "name": "Jinwook Park",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72579",
+  "section": "MU 091J-JP_H0 - Cello",
+  "subject": "MU",
+  "number": "091J",
+  "section_code": "JP_H0",
+  "course_code": "MU091J",
+  "professors": [
+   {
+    "name": "Eliza Meyer",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72578",
+  "section": "MU 091J-JP_V0 - Piano",
+  "subject": "MU",
+  "number": "091J",
+  "section_code": "JP_V0",
+  "course_code": "MU091J",
+  "professors": [
+   {
+    "name": "Morgan Lee",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71745",
+  "section": "MU 114-JP_A - Jazz Improvisation",
+  "subject": "MU",
+  "number": "114",
+  "section_code": "JP_A",
+  "course_code": "MU114",
+  "professors": [
+   {
+    "name": "Brendon Wilkins",
+    "rmp_name": "Brendon Wilkins",
+    "rmp_id": "VGVhY2hlci0yODk0MTY3",
+    "department": "Music",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71936",
+  "section": "MU 118-JP - African Music",
+  "subject": "MU",
+  "number": "118",
+  "section_code": "JP",
+  "course_code": "MU118",
+  "professors": [
+   {
+    "name": "Jordan Benissan",
+    "rmp_name": "Jordan Benissan",
+    "rmp_id": "VGVhY2hlci0xNDE3MDM5",
+    "department": "Music",
+    "match_type": "exact",
+    "course_review_count": 5,
+    "avg_difficulty_1to5": 2.0,
+    "difficulty_n": 5,
+    "avg_quality_1to5": 3.2,
+    "quality_n": 5,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": 0.5,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": [
+     {
+      "id": "UmF0aW5nLTIzMjYwNDg3",
+      "legacyId": 23260487,
+      "class": "MU118",
+      "date": "2014-05-15 23:18:24 +0000 UTC",
+      "difficultyRating": 3,
+      "clarityRating": 4,
+      "wouldTakeAgain": null,
+      "grade": ""
+     },
+     {
+      "id": "UmF0aW5nLTIzMjYwNDc4",
+      "legacyId": 23260478,
+      "class": "MU118",
+      "date": "2014-05-15 23:16:29 +0000 UTC",
+      "difficultyRating": 3,
+      "clarityRating": 5,
+      "wouldTakeAgain": null,
+      "grade": ""
+     },
+     {
+      "id": "UmF0aW5nLTE4MjA0Mzcw",
+      "legacyId": 18204370,
+      "class": "MU118",
+      "date": "2011-02-02 14:13:51 +0000 UTC",
+      "difficultyRating": 1,
+      "clarityRating": 3,
+      "wouldTakeAgain": null,
+      "grade": ""
+     },
+     {
+      "id": "UmF0aW5nLTE3NzcxOTYz",
+      "legacyId": 17771963,
+      "class": "MU118",
+      "date": "2010-11-15 17:33:02 +0000 UTC",
+      "difficultyRating": 2,
+      "clarityRating": 2,
+      "wouldTakeAgain": null,
+      "grade": ""
+     },
+     {
+      "id": "UmF0aW5nLTE2ODY3NTU4",
+      "legacyId": 16867558,
+      "class": "MU118",
+      "date": "2010-03-12 02:19:30 +0000 UTC",
+      "difficultyRating": 1,
+      "clarityRating": 2,
+      "wouldTakeAgain": null,
+      "grade": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71988",
+  "section": "MU 219-JP - Broadway in Progress",
+  "subject": "MU",
+  "number": "219",
+  "section_code": "JP",
+  "course_code": "MU219",
+  "professors": [
+   {
+    "name": "Wee Kiat Chia",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72018",
+  "section": "MU 220-JP - Recording Studio Techniques",
+  "subject": "MU",
+  "number": "220",
+  "section_code": "JP",
+  "course_code": "MU220",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71784",
+  "section": "PL 212-A - Puzzles and Paradoxes",
+  "subject": "PL",
+  "number": "212",
+  "section_code": "A",
+  "course_code": "PL212",
+  "professors": [
+   {
+    "name": "Dan Cohen",
+    "rmp_name": "Daniel H. Cohen",
+    "rmp_id": "VGVhY2hlci02Mzk3Ng==",
+    "department": "Philosophy",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71882",
+  "section": "PO 297A-JP - Restoring Confidence: Financial Crises and Policy Responses",
+  "subject": "PO",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "PO297A",
+  "professors": [
+   {
+    "name": "Molly Mahar",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71998",
+  "section": "PO 297D-JP - Covering Foreign News: Wars, Geopolitics and Everyday Life Around the World",
+  "subject": "PO",
+  "number": "297D",
+  "section_code": "JP",
+  "course_code": "PO297D",
+  "professors": [
+   {
+    "name": "Nicholas Jacobs",
+    "rmp_name": "Nicholas Jacobs",
+    "rmp_id": "VGVhY2hlci0yNjc0NzQ5",
+    "department": "Government",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$72028",
+  "section": "PO 397A-JP - Law and Public Policy for Change",
+  "subject": "PO",
+  "number": "397A",
+  "section_code": "JP",
+  "course_code": "PO397A",
+  "professors": [
+   {
+    "name": "Andru Volinksy",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71997",
+  "section": "PS 210-JP - Culture and the Workplace",
+  "subject": "PS",
+  "number": "210",
+  "section_code": "JP",
+  "course_code": "PS210",
+  "professors": [
+   {
+    "name": "Luke Brooks-Shesler",
+    "rmp_name": "Luke Brooks-Shesler",
+    "rmp_id": "VGVhY2hlci0yOTIxMDM4",
+    "department": "Psychology",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71985",
+  "section": "RE 242-JP - The Good Life",
+  "subject": "RE",
+  "number": "242",
+  "section_code": "JP",
+  "course_code": "RE242",
+  "professors": []
+ },
+ {
+  "workday_id": "15194$71726",
+  "section": "SO 212J-JP - Introduction to GIS and Spatial Analysis",
+  "subject": "SO",
+  "number": "212J",
+  "section_code": "JP",
+  "course_code": "SO212J",
+  "professors": [
+   {
+    "name": "Manny Gimond",
+    "excluded": true,
+    "reason": "lastname-only",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71931",
+  "section": "ST 297A-JP - America in the Atomic Age",
+  "subject": "ST",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "ST297A",
+  "professors": [
+   {
+    "name": "Heather Jahrling",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71937",
+  "section": "ST 297B-JP - Technology and the City",
+  "subject": "ST",
+  "number": "297B",
+  "section_code": "JP",
+  "course_code": "ST297B",
+  "professors": [
+   {
+    "name": "Matthew Goldman",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71961",
+  "section": "WD 297-JP - Spies!",
+  "subject": "WD",
+  "number": "297",
+  "section_code": "JP",
+  "course_code": "WD297",
+  "professors": [
+   {
+    "name": "Marcus Alaimo",
+    "excluded": true,
+    "reason": "no-rmp-lastname",
+    "course_review_count": 0,
+    "reviews": []
+   }
+  ]
+ },
+ {
+  "workday_id": "15194$71932",
+  "section": "WG 297A-JP - Feminist Documentaries",
+  "subject": "WG",
+  "number": "297A",
+  "section_code": "JP",
+  "course_code": "WG297A",
+  "professors": [
+   {
+    "name": "Sonja Thomas",
+    "rmp_name": "Sonja Thomas",
+    "rmp_id": "VGVhY2hlci0yNzUyMDM0",
+    "department": "Women's Studies",
+    "match_type": "exact",
+    "course_review_count": 0,
+    "avg_difficulty_1to5": null,
+    "difficulty_n": 0,
+    "avg_quality_1to5": null,
+    "quality_n": 0,
+    "would_take_again_pct": null,
+    "wta_n": 0,
+    "easiness_proxy": null,
+    "easiness_proxy_note": "linear proxy (3-difficulty)/2 mapping RMP 1-5 to [-1,+1]; NOT a measured Dartmouth Layup List score",
+    "reviews": []
+   }
+  ]
+ }
+]
