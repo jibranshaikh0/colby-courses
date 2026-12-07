@@ -3,3 +3,7 @@ raw-*.json
 .playwright-mcp/
 snap.yml
 __pycache__/
+
+# React app build artifacts
+app/node_modules/
+app/dist/
