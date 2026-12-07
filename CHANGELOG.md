@@ -2,6 +2,22 @@
 
 All notable changes to Rate A Mule are documented here, newest first.
 
+## 2026-12-07 - Spring 2027 + Jan Plan 2027 terms
+
+Rate A Mule now covers three terms. Course data for Spring 2027 (664 sections) and
+Jan Plan 2027 (120 sections) was exported live from Colby Workday's Find Course Sections
+for Registration report and run through the same parse + RMP-matching pipeline as Fall 2026.
+
+- A Term selector in the top nav switches terms; per-term data loads on demand and the
+  choice survives in deep links (`#catalog?term=spring2027`). `data/terms.json` is the
+  manifest; a term appears only once its data files are committed.
+- RMP enrichment gained a `--term` flag and now builds per-term ratings files
+  (`python3 data/build_rmp_enrichment.py --term spring2027`).
+- `parse_workday.py` now accepts hyphenated section codes (`AR 117-JP-A`), which Jan Plan
+  multi-section courses use; verified byte-identical output on all Fall 2026 sections.
+- Jan Plan RMP coverage is sparse by nature (mostly one-off offerings): 1/120 sections has
+  a course-pair review, versus 87/664 for Spring and 113/861 for Fall.
+
 ## 2026-12-07 - Full astryx React rebuild (50aa68b)
 
 The whole site was rebuilt on Meta's astryx design system (meta/astryx): React 19 + StyleX,
